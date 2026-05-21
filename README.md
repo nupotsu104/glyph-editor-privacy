@@ -1,0 +1,1 @@
+# glyph-editor-privacy
